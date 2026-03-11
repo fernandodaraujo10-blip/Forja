@@ -1,0 +1,45 @@
+{
+    "name": "Forja – Forjador de Elite",
+    "short_name": "Forja",
+    "description": "Construa sua melhor versão. Rotina, evolução e missões em um só app.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#1a1512",
+    "theme_color": "#d4af37",
+    "lang": "pt-BR",
+    "categories": [
+        "lifestyle",
+        "productivity"
+    ],
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [],
+    "shortcuts": [
+        {
+            "name": "Painel",
+            "short_name": "Painel",
+            "description": "Acesse seu painel principal",
+            "url": "/#painel"
+        },
+        {
+            "name": "Rotina",
+            "short_name": "Rotina",
+            "description": "Veja sua rotina do dia",
+            "url": "/#rotina"
+        }
+    ]
+}

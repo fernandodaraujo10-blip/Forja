@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forja-bg: #111111;
+  --color-forja-surface: #1C1714;
+  --color-forja-card: #2A211C;
+  --color-forja-gold: #C89B3C;
+  --color-forja-bronze: #8C6239;
+  --color-forja-text: #F3E7D0;
+  --color-forja-text-muted: #CDBFA8;
+  --color-forja-border: #4C3A2B;
+  --color-forja-success: #5E7D4E;
+  --color-forja-danger: #7A2E2E;
+  --color-forja-warning: #A8741A;
+  --color-forja-info: #23404A;
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: var(--color-forja-border);
+    border-radius: 10px;
+  }
+  .custom-scrollbar:hover::-webkit-scrollbar-thumb {
+    background-color: var(--color-forja-bronze);
+  }
+  
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+  }
+}
+
+body {
+  background-color: var(--color-forja-bg);
+  color: var(--color-forja-text);
+  font-family: 'Inter', system-ui, sans-serif;
+}
